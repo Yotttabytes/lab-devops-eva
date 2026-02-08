@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: hellodocker-deployment
-        image: jamesndubuisi/hellodocker
+        image: yotttabyte/lab-devops-eva
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 80
